@@ -1,13 +1,13 @@
 {
-  "refreshedAt": "2026-11-29T07:45:38.533Z",
+  "refreshedAt": "2026-11-29T20:44:32.018Z",
   "catalogueMovies": 838,
   "moviesWithTmdbIds": 838,
-  "moviesSuccessfullyRefreshed": 30,
+  "moviesSuccessfullyRefreshed": 25,
   "movieFailures": [],
   "moviesWithTmdbRating": 766,
   "moviesWithoutTmdbRating": 72,
-  "uniqueCatalogueActors": 264,
-  "actorsSuccessfullyRefreshed": 7,
+  "uniqueCatalogueActors": 213,
+  "actorsSuccessfullyRefreshed": 0,
   "actorFailures": [],
   "imageWarnings": [],
   "freshMovieRecords": 838,
@@ -15,9 +15,9 @@
   "freshActors": 2803,
   "staleActors": 0,
   "legacyActorsAwaitingFreshnessTimestamp": 5499,
-  "freshImages": 38,
+  "freshImages": 26,
   "staleImages": 0,
   "legacyImagesAwaitingFreshnessTimestamp": 0,
   "oldestSuccessfulFetchAt": "2026-09-25T18:44:20.927Z",
-  "oldestSuccessfulFetchAgeDays": 64
+  "oldestSuccessfulFetchAgeDays": 65
 }
