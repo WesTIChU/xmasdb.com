@@ -74981,9 +74981,9 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1754947",
       "imdb": "https://www.imdb.com/title/tt43674919/"
     },
-    "tmdbUpdatedAt": "2026-11-28T20:24:05.639Z",
+    "tmdbUpdatedAt": "2026-11-29T07:45:17.678Z",
     "premiereDate": "2026-12-19",
-    "tmdbFetchedAt": "2026-11-28T20:24:05.639Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:17.678Z",
     "keywords": [
       {
         "name": "fake relationship",
@@ -74998,7 +74998,7 @@ export const MOVIES: Movie[] = [
       "value": "G",
       "country": "US",
       "source": "tmdb",
-      "lastConfirmedAt": "2026-11-28T20:24:05.639Z"
+      "lastConfirmedAt": "2026-11-29T07:45:17.678Z"
     }
   },
   {
@@ -147939,6 +147939,16 @@ export const MOVIES: Movie[] = [
         "tmdbPersonId": 6010335,
         "profileUrl": "https://image.tmdb.org/t/p/w500/bwmyKTPfwMCUhF5iqaTFDWit1Xm.jpg",
         "order": 10
+      },
+      {
+        "actorId": "169279",
+        "name": "Justin Bruening",
+        "character": "Darek",
+        "slug": "justin-bruening",
+        "tmdbPersonId": 169279,
+        "profileUrl": "/images/people/169279.webp",
+        "order": 11,
+        "birthday": "1979-09-24"
       }
     ],
     "director": "Ryan Landels",
@@ -148003,6 +148013,13 @@ export const MOVIES: Movie[] = [
         "note": "Disney+"
       },
       {
+        "country": "MX",
+        "releaseDate": "2026-11-29T00:00:00.000Z",
+        "type": 4,
+        "certification": "A",
+        "note": "DISNEY+"
+      },
+      {
         "country": "PH",
         "releaseDate": "2026-11-29T00:00:00.000Z",
         "type": 4,
@@ -148049,17 +148066,17 @@ export const MOVIES: Movie[] = [
         "creditId": "6935710da6aa1a4fec70aca3"
       }
     ],
-    "voteAverage": 0,
-    "voteCount": 0,
-    "status": "coming-soon",
-    "isComingSoon": true,
+    "voteAverage": 8.5,
+    "voteCount": 1,
+    "status": "collection",
+    "isComingSoon": false,
     "links": {
       "tmdb": "https://www.themoviedb.org/movie/1594516",
       "imdb": "https://www.imdb.com/title/tt39126701/"
     },
     "backdropUrl": "/images/backdrops/1594516.jpg",
-    "tmdbUpdatedAt": "2026-11-28T20:24:06.508Z",
-    "tmdbFetchedAt": "2026-11-28T20:24:06.508Z",
+    "tmdbUpdatedAt": "2026-11-29T07:45:18.684Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:18.684Z",
     "keywords": [
       {
         "id": 9799,
@@ -148076,6 +148093,10 @@ export const MOVIES: Movie[] = [
       {
         "id": 272698,
         "name": "christmas romance"
+      },
+      {
+        "id": 324713,
+        "name": "whimsical"
       }
     ]
   },
@@ -148159,14 +148180,14 @@ export const MOVIES: Movie[] = [
     ],
     "voteAverage": 0,
     "voteCount": 0,
-    "status": "coming-soon",
-    "isComingSoon": true,
+    "status": "collection",
+    "isComingSoon": false,
     "links": {
       "tmdb": "https://www.themoviedb.org/movie/1773316",
       "imdb": "https://www.imdb.com/title/tt46076602/"
     },
-    "tmdbUpdatedAt": "2026-11-28T20:24:07.133Z",
-    "tmdbFetchedAt": "2026-11-28T20:24:07.133Z",
+    "tmdbUpdatedAt": "2026-11-29T07:45:19.273Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:19.273Z",
     "keywords": [
       {
         "name": "teacher",
@@ -148369,8 +148390,8 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1773298",
       "imdb": "https://www.imdb.com/title/tt43746550/"
     },
-    "tmdbUpdatedAt": "2026-11-28T20:24:07.740Z",
-    "tmdbFetchedAt": "2026-11-28T20:24:07.740Z",
+    "tmdbUpdatedAt": "2026-11-29T07:45:19.866Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:19.866Z",
     "keywords": [],
     "backdropUrl": "/images/backdrops/1773298.jpg"
   },
@@ -148586,8 +148607,8 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1773293",
       "imdb": "https://www.imdb.com/title/tt40629979/"
     },
-    "tmdbUpdatedAt": "2026-11-28T20:24:08.369Z",
-    "tmdbFetchedAt": "2026-11-28T20:24:08.369Z",
+    "tmdbUpdatedAt": "2026-11-29T07:45:20.463Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:20.463Z",
     "keywords": [],
     "backdropUrl": "/images/backdrops/1773293.jpg"
   },
@@ -148704,8 +148725,8 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1773286",
       "imdb": "https://www.imdb.com/title/tt46076619/"
     },
-    "tmdbUpdatedAt": "2026-11-28T20:24:08.983Z",
-    "tmdbFetchedAt": "2026-11-28T20:24:08.983Z",
+    "tmdbUpdatedAt": "2026-11-29T07:45:21.096Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:21.096Z",
     "keywords": [
       {
         "name": "ornament",
@@ -148915,9 +148936,9 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1602653",
       "imdb": "https://www.imdb.com/title/tt39380754/"
     },
-    "tmdbUpdatedAt": "2026-11-28T20:24:09.643Z",
+    "tmdbUpdatedAt": "2026-11-29T07:45:21.911Z",
     "backdropUrl": "/images/backdrops/1602653.jpg",
-    "tmdbFetchedAt": "2026-11-28T20:24:09.643Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:21.911Z",
     "keywords": [
       {
         "id": 4379,
@@ -149130,8 +149151,8 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1773280",
       "imdb": "https://www.imdb.com/title/tt46064715/"
     },
-    "tmdbUpdatedAt": "2026-11-28T20:24:10.067Z",
-    "tmdbFetchedAt": "2026-11-28T20:24:10.067Z",
+    "tmdbUpdatedAt": "2026-11-29T07:45:22.305Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:22.305Z",
     "director": "Ali Liebert",
     "keywords": [
       {
@@ -149287,9 +149308,9 @@ export const MOVIES: Movie[] = [
     "links": {
       "tmdb": "https://www.themoviedb.org/movie/1733866"
     },
-    "tmdbUpdatedAt": "2026-11-28T20:24:10.656Z",
+    "tmdbUpdatedAt": "2026-11-29T07:45:22.881Z",
     "imdbId": "tt43750204",
-    "tmdbFetchedAt": "2026-11-28T20:24:10.656Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:22.881Z",
     "keywords": [],
     "backdropUrl": "/images/backdrops/1733866.jpg"
   },
@@ -149433,8 +149454,8 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1773035",
       "imdb": "https://www.imdb.com/title/tt41783274/"
     },
-    "tmdbUpdatedAt": "2026-11-28T20:24:11.049Z",
-    "tmdbFetchedAt": "2026-11-28T20:24:11.049Z",
+    "tmdbUpdatedAt": "2026-11-29T07:45:25.925Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:25.925Z",
     "alternativeTitles": [
       {
         "title": "A Christmas Through Your Eyes",
@@ -149462,7 +149483,8 @@ export const MOVIES: Movie[] = [
         "id": 322268,
         "name": "comedy"
       }
-    ]
+    ],
+    "backdropUrl": "/images/backdrops/1773035.jpg"
   },
   {
     "id": "hallmark-2026-noelle-nomads",
@@ -149554,9 +149576,9 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1773275",
       "imdb": "https://www.imdb.com/title/tt46076883/"
     },
-    "tmdbUpdatedAt": "2026-11-28T20:24:11.437Z",
+    "tmdbUpdatedAt": "2026-11-29T07:45:26.310Z",
     "director": "Jeff Beesley",
-    "tmdbFetchedAt": "2026-11-28T20:24:11.437Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:26.310Z",
     "keywords": []
   },
   {
@@ -149683,8 +149705,8 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1773270",
       "imdb": "https://www.imdb.com/title/tt46076903/"
     },
-    "tmdbUpdatedAt": "2026-11-28T20:24:11.847Z",
-    "tmdbFetchedAt": "2026-11-28T20:24:11.847Z",
+    "tmdbUpdatedAt": "2026-11-29T07:45:26.689Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:26.689Z",
     "keywords": [
       {
         "id": 11836,
@@ -149808,8 +149830,8 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1773266",
       "imdb": "https://www.imdb.com/title/tt46076921/"
     },
-    "tmdbUpdatedAt": "2026-11-28T20:24:12.040Z",
-    "tmdbFetchedAt": "2026-11-28T20:24:12.040Z",
+    "tmdbUpdatedAt": "2026-11-29T07:45:26.880Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:26.880Z",
     "keywords": [
       {
         "id": 207317,
@@ -149936,8 +149958,8 @@ export const MOVIES: Movie[] = [
       "imdb": "https://www.imdb.com/title/tt46076940/"
     },
     "premiereDate": "2026-12-20",
-    "tmdbUpdatedAt": "2026-11-28T20:24:12.625Z",
-    "tmdbFetchedAt": "2026-11-28T20:24:12.625Z",
+    "tmdbUpdatedAt": "2026-11-29T07:45:27.457Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:27.457Z",
     "alternativeTitles": [
       {
         "title": "Single at the Wedding",
@@ -168353,8 +168375,8 @@ export const MOVIES: Movie[] = [
     "director": "Nicholas Humphries",
     "tmdbId": 1774011,
     "imdbId": "tt43768739",
-    "isComingSoon": true,
-    "status": "coming-soon",
+    "isComingSoon": false,
+    "status": "collection",
     "originalTitle": "A Rescue Dog for Christmas",
     "genres": [
       {
@@ -168395,9 +168417,9 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-11-28T20:24:13.215Z",
+    "tmdbUpdatedAt": "2026-11-29T07:45:28.030Z",
     "premiereDate": "2026-11-28",
-    "tmdbFetchedAt": "2026-11-28T20:24:13.215Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:28.030Z",
     "alternativeTitles": [
       {
         "title": "A Christmas Rescue",
@@ -168448,106 +168470,114 @@ export const MOVIES: Movie[] = [
     "brandId": "gaf",
     "releaseDate": "2026-12-13",
     "synopsis": "Abby inherits her aunt's tree farm under the condition she spends two weeks working there. With the help from Ethan, the farm's longtime caretaker and Abby's best childhood friend, Abby learns that the farm is much more than just a place.",
-    "posterUrl": "",
+    "posterUrl": "/images/posters/1702318.jpg",
     "cast": [
       {
-        "actorId": "543990",
-        "name": "Merritt Patterson",
-        "character": "",
-        "slug": "merritt-patterson",
-        "tmdbPersonId": 543990,
-        "profileUrl": "/images/people/543990.webp",
+        "actorId": "84948",
+        "name": "Katie Leclerc",
+        "character": "Abby",
+        "slug": "katie-leclerc",
+        "tmdbPersonId": 84948,
+        "profileUrl": "/images/people/84948.webp",
         "order": 0,
-        "birthday": "1990-09-02"
+        "birthday": "1986-11-06"
       },
       {
-        "actorId": "934219",
-        "name": "Liam McIntyre",
-        "character": "",
-        "slug": "liam-mcintyre",
-        "tmdbPersonId": 934219,
-        "profileUrl": "/images/people/934219.webp",
+        "actorId": "60293",
+        "name": "Jeremy Guilbaut",
+        "character": "Ethan",
+        "slug": "jeremy-guilbaut",
+        "tmdbPersonId": 60293,
+        "profileUrl": "/images/people/60293.webp",
         "order": 1,
-        "birthday": "1982-02-08"
-      },
-      {
-        "actorId": "175583",
-        "name": "Charlene Amoia",
-        "character": "Giselle",
-        "slug": "charlene-amoia",
-        "tmdbPersonId": 175583,
-        "profileUrl": "/images/people/175583.webp",
-        "order": 2,
-        "birthday": "1982-09-25"
-      },
-      {
-        "actorId": "169620",
-        "name": "Marisa Brown",
-        "character": "Lyla Brant",
-        "slug": "marisa-brown",
-        "tmdbPersonId": 169620,
-        "profileUrl": "/images/people/169620.webp",
-        "order": 3
+        "birthday": "1980-06-02"
       },
       {
         "actorId": "4373175",
         "name": "Austin Valli",
-        "character": "Sam Swift",
+        "character": "Justin",
         "slug": "austin-valli",
         "tmdbPersonId": 4373175,
         "profileUrl": "/images/people/4373175.webp",
+        "order": 2
+      },
+      {
+        "actorId": "5648171",
+        "name": "Liz McKendry",
+        "character": "Katherine",
+        "slug": "liz-mckendry",
+        "tmdbPersonId": 5648171,
+        "order": 3
+      },
+      {
+        "actorId": "169620",
+        "name": "Marisa Brown",
+        "character": "Megan",
+        "slug": "marisa-brown",
+        "tmdbPersonId": 169620,
+        "profileUrl": "/images/people/169620.webp",
         "order": 4
       },
       {
-        "actorId": "161898",
-        "name": "Tamara Fay",
-        "character": "Claire Shapiro",
-        "slug": "tamara-fay",
-        "tmdbPersonId": 161898,
-        "profileUrl": "/images/people/161898.webp",
+        "actorId": "1992580",
+        "name": "Margo Davis",
+        "character": "Older Woman",
+        "slug": "margo-davis",
+        "tmdbPersonId": 1992580,
         "order": 5
-      },
-      {
-        "actorId": "1992591",
-        "name": "Ashley Szczerbacki",
-        "character": "Kendall",
-        "slug": "ashley-szczerbacki",
-        "tmdbPersonId": 1992591,
-        "profileUrl": "/images/people/1992591.webp",
-        "order": 6
-      },
-      {
-        "actorId": "1188244",
-        "name": "Edward Lewis French",
-        "character": "Clive",
-        "slug": "edward-lewis-french",
-        "tmdbPersonId": 1188244,
-        "profileUrl": "/images/people/1188244.webp",
-        "order": 7
-      },
-      {
-        "actorId": "6240367",
-        "name": "Lisa Tracy",
-        "character": "Mrs. Pendleton",
-        "slug": "lisa-tracy",
-        "tmdbPersonId": 6240367,
-        "order": 8
       },
       {
         "actorId": "6066318",
         "name": "Sean Greenhouse",
-        "character": "Coffee Shop Patron",
+        "character": "Jingle Fest Attendee",
         "slug": "sean-greenhouse",
         "tmdbPersonId": 6066318,
-        "order": 9
+        "order": 6
       },
       {
-        "actorId": "4278657",
-        "name": "Christine Hulton",
-        "character": "Publisher Employee",
-        "slug": "christine-hulton",
-        "tmdbPersonId": 4278657,
-        "order": 10
+        "actorId": "3054851",
+        "name": "Nancy Harding",
+        "character": "Rose",
+        "slug": "nancy-harding",
+        "tmdbPersonId": 3054851,
+        "profileUrl": "/images/people/3054851.webp",
+        "order": 7
+      },
+      {
+        "actorId": "6704050",
+        "name": "Diane Marzec",
+        "character": "Jingle Fest Attendee",
+        "slug": "diane-marzec",
+        "tmdbPersonId": 6704050,
+        "order": 8
+      },
+      {
+        "actorId": "2559037",
+        "name": "Jeffrey Vincent Thompson",
+        "character": "Frank",
+        "slug": "jeffrey-vincent-thompson",
+        "tmdbPersonId": 2559037,
+        "profileUrl": "/images/people/2559037.webp",
+        "order": 9,
+        "birthday": "1961-05-27"
+      },
+      {
+        "actorId": "1890247",
+        "name": "Gina Vitori",
+        "character": "Kayla",
+        "slug": "gina-vitori",
+        "tmdbPersonId": 1890247,
+        "profileUrl": "/images/people/1890247.webp",
+        "order": 10,
+        "birthday": "1993-05-01"
+      },
+      {
+        "actorId": "3817020",
+        "name": "Frankie Zabilka",
+        "character": "Seth",
+        "slug": "frankie-zabilka",
+        "tmdbPersonId": 3817020,
+        "order": 11
       }
     ],
     "director": "Kelly Edwards",
@@ -168600,10 +168630,11 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-11-28T20:24:13.417Z",
+    "tmdbUpdatedAt": "2026-11-29T07:45:30.219Z",
     "premiereDate": "2026-12-13",
-    "tmdbFetchedAt": "2026-11-28T20:24:13.417Z",
-    "keywords": []
+    "tmdbFetchedAt": "2026-11-29T07:45:30.219Z",
+    "keywords": [],
+    "backdropUrl": "/images/backdrops/1702318.jpg"
   },
   {
     "id": "gaf-2026-a-second-chance-christmas",
@@ -168822,9 +168853,9 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-11-28T20:24:14.018Z",
+    "tmdbUpdatedAt": "2026-11-29T07:45:30.813Z",
     "premiereDate": "2026-12-03",
-    "tmdbFetchedAt": "2026-11-28T20:24:14.018Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:30.813Z",
     "alternativeTitles": [
       {
         "title": "The Ornament Library",
@@ -168841,7 +168872,7 @@ export const MOVIES: Movie[] = [
       "value": "G",
       "country": "US",
       "source": "tmdb",
-      "lastConfirmedAt": "2026-11-28T20:24:14.018Z"
+      "lastConfirmedAt": "2026-11-29T07:45:30.813Z"
     },
     "backdropUrl": "/images/backdrops/1768108.jpg"
   },
@@ -171151,9 +171182,9 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-11-28T20:24:14.644Z",
+    "tmdbUpdatedAt": "2026-11-29T07:45:31.404Z",
     "premiereDate": "2026-11-29",
-    "tmdbFetchedAt": "2026-11-28T20:24:14.644Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:31.404Z",
     "imdbId": "tt44127266",
     "keywords": [
       {
@@ -171269,9 +171300,9 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-11-28T20:24:14.836Z",
+    "tmdbUpdatedAt": "2026-11-29T07:45:31.605Z",
     "premiereDate": "2026-12-12",
-    "tmdbFetchedAt": "2026-11-28T20:24:14.836Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:31.605Z",
     "imdbId": "tt46668597",
     "keywords": [
       {
@@ -171423,7 +171454,7 @@ export const MOVIES: Movie[] = [
     "brandId": "gaf",
     "releaseDate": "2026-12-06",
     "synopsis": "When a food critic with no culinary abilities of her own is tasked with preparing her family's first Christmas dinner since the passing of their beloved matriarch, she is forced to enlist the help of a local French food truck owner whom she nearly put out of business with a bad review.",
-    "posterUrl": "",
+    "posterUrl": "/images/posters/1682440.jpg",
     "cast": [
       {
         "actorId": "43286",
@@ -171597,16 +171628,17 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-11-28T20:24:15.041Z",
+    "tmdbUpdatedAt": "2026-11-29T07:45:34.398Z",
     "premiereDate": "2026-12-06",
-    "tmdbFetchedAt": "2026-11-28T20:24:15.041Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:34.398Z",
     "alternativeTitles": [
       {
         "title": "A Culinary Christmas",
         "country": "US"
       }
     ],
-    "keywords": []
+    "keywords": [],
+    "backdropUrl": "/images/backdrops/1682440.jpg"
   },
   {
     "id": "uptv-2026-snowbody-like-you",
@@ -193757,8 +193789,8 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-11-28T20:24:15.232Z",
-    "tmdbFetchedAt": "2026-11-28T20:24:15.232Z",
+    "tmdbUpdatedAt": "2026-11-29T07:45:34.611Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:34.611Z",
     "director": "Marni Banack",
     "premiereDate": "2026-12-03",
     "keywords": [
@@ -193891,8 +193923,8 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-11-28T20:24:15.659Z",
-    "tmdbFetchedAt": "2026-11-28T20:24:15.659Z",
+    "tmdbUpdatedAt": "2026-11-29T07:45:35.004Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:35.004Z",
     "director": "Sean Stencil",
     "premiereDate": "2026-12-17",
     "keywords": [
@@ -198984,8 +199016,8 @@ export const MOVIES: Movie[] = [
     "director": "Roger M. Bobb",
     "tmdbId": 1799512,
     "imdbId": "tt48360114",
-    "isComingSoon": true,
-    "status": "coming-soon",
+    "isComingSoon": false,
+    "status": "collection",
     "originalTitle": "Christmas Everyday: Married and Bright",
     "runtimeMinutes": 88,
     "genres": [
@@ -199031,8 +199063,8 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-11-28T20:24:16.242Z",
-    "tmdbFetchedAt": "2026-11-28T20:24:16.242Z",
+    "tmdbUpdatedAt": "2026-11-29T07:45:35.576Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:35.576Z",
     "premiereDate": "2026-11-28",
     "backdropUrl": "/images/backdrops/1799512.jpg"
   },
@@ -199199,8 +199231,8 @@ export const MOVIES: Movie[] = [
     "director": "David DeCoteau",
     "tmdbId": 1741641,
     "imdbId": "tt40870410",
-    "isComingSoon": true,
-    "status": "coming-soon",
+    "isComingSoon": false,
+    "status": "collection",
     "originalTitle": "Checking Inn for Christmas",
     "alternativeTitles": [
       {
@@ -199259,8 +199291,8 @@ export const MOVIES: Movie[] = [
     ],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-11-28T20:24:16.645Z",
-    "tmdbFetchedAt": "2026-11-28T20:24:16.645Z",
+    "tmdbUpdatedAt": "2026-11-29T07:45:35.966Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:35.966Z",
     "premiereDate": "2026-11-28",
     "trailerYoutubeKey": "wTi9F_6BH04",
     "keywords": [
@@ -199419,8 +199451,8 @@ export const MOVIES: Movie[] = [
     ],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-11-28T20:24:16.838Z",
-    "tmdbFetchedAt": "2026-11-28T20:24:16.838Z",
+    "tmdbUpdatedAt": "2026-11-29T07:45:36.157Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:36.157Z",
     "premiereDate": "2026-12-05",
     "imdbId": "tt49763202",
     "keywords": [
@@ -199668,8 +199700,8 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-11-28T20:24:17.030Z",
-    "tmdbFetchedAt": "2026-11-28T20:24:17.030Z",
+    "tmdbUpdatedAt": "2026-11-29T07:45:36.351Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:36.351Z",
     "premiereDate": "2026-12-06",
     "imdbId": "tt50360277"
   },
@@ -199736,8 +199768,8 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-11-28T20:24:17.225Z",
-    "tmdbFetchedAt": "2026-11-28T20:24:17.225Z",
+    "tmdbUpdatedAt": "2026-11-29T07:45:36.542Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:36.542Z",
     "premiereDate": "2026-12-12",
     "imdbId": "tt50414162"
   },
@@ -199821,8 +199853,8 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-11-28T20:24:17.415Z",
-    "tmdbFetchedAt": "2026-11-28T20:24:17.415Z",
+    "tmdbUpdatedAt": "2026-11-29T07:45:36.733Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:36.733Z",
     "premiereDate": "2026-12-12",
     "imdbId": "tt50414173"
   },
@@ -199886,8 +199918,8 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-11-28T20:24:17.611Z",
-    "tmdbFetchedAt": "2026-11-28T20:24:17.611Z",
+    "tmdbUpdatedAt": "2026-11-29T07:45:36.930Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:36.930Z",
     "premiereDate": "2026-12-13",
     "imdbId": "tt50414384"
   },
@@ -199954,8 +199986,8 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-11-28T20:24:17.806Z",
-    "tmdbFetchedAt": "2026-11-28T20:24:17.806Z",
+    "tmdbUpdatedAt": "2026-11-29T07:45:37.120Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:37.120Z",
     "premiereDate": "2026-12-19"
   },
   {

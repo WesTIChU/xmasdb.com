@@ -33511,6 +33511,16 @@
     "tmdbUpdatedAt": "2026-09-20T16:20:33.135Z"
   },
   {
+    "id": "6704050",
+    "slug": "diane-marzec",
+    "name": "Diane Marzec",
+    "tmdbPersonId": 6704050,
+    "knownForDepartment": "Acting",
+    "knownCredits": 1,
+    "tmdbUpdatedAt": "2026-11-29T07:45:37.403Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:37.403Z"
+  },
+  {
     "id": "1226700",
     "slug": "diane-messina-stanley",
     "name": "Diane Messina Stanley",
@@ -41831,6 +41841,17 @@
     "tmdbUpdatedAt": "2026-09-20T16:20:52.904Z"
   },
   {
+    "id": "3817020",
+    "slug": "frankie-zabilka",
+    "name": "Frankie Zabilka",
+    "tmdbPersonId": 3817020,
+    "imdbPersonId": "nm8124932",
+    "knownForDepartment": "Acting",
+    "knownCredits": 4,
+    "tmdbUpdatedAt": "2026-11-29T07:45:37.596Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:37.596Z"
+  },
+  {
     "id": "1629370",
     "slug": "franz-lang",
     "name": "Franz Lang",
@@ -44311,6 +44332,29 @@
     "knownForDepartment": "Production",
     "knownCredits": 19,
     "tmdbUpdatedAt": "2026-09-22T20:53:19.133Z"
+  },
+  {
+    "id": "1890247",
+    "slug": "gina-vitori",
+    "name": "Gina Vitori",
+    "tmdbPersonId": 1890247,
+    "photoUrl": "/images/people/1890247.webp",
+    "profileUrl": "/images/people/1890247.webp",
+    "birthday": "1993-05-01",
+    "placeOfBirth": "New York, New York, U.S",
+    "biography": "Gina Vitori is an actress and producer, known for Tryst 2015, 9-1-1 2018 and Frenzy 2018.",
+    "imdbPersonId": "nm6821518",
+    "gender": "Female",
+    "knownForDepartment": "Acting",
+    "knownCredits": 37,
+    "alsoKnownAs": [
+      "Gina Marie Vitori"
+    ],
+    "instagramId": "ginavitori",
+    "twitterId": "ginavitori",
+    "facebookId": "gina.vitori",
+    "tmdbUpdatedAt": "2026-11-29T07:45:38.426Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:38.426Z"
   },
   {
     "id": "ginna-claire",
@@ -55923,8 +55967,9 @@
     "imdbPersonId": "nm0346885",
     "gender": "Male",
     "knownForDepartment": "Acting",
-    "knownCredits": 35,
-    "tmdbUpdatedAt": "2026-09-20T16:18:15.937Z"
+    "knownCredits": 36,
+    "tmdbUpdatedAt": "2026-11-29T07:45:37.570Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:37.570Z"
   },
   {
     "id": "jeremy-hoffman",
@@ -63630,13 +63675,14 @@
     "imdbPersonId": "nm1472010",
     "gender": "Male",
     "knownForDepartment": "Acting",
-    "knownCredits": 38,
+    "knownCredits": 39,
     "alsoKnownAs": [
       "Justin S. Bruening",
       "저스틴 브루닝",
       "جاستین برونینگ"
     ],
-    "tmdbUpdatedAt": "2026-09-20T16:19:55.719Z"
+    "tmdbUpdatedAt": "2026-11-29T07:45:37.557Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:37.557Z"
   },
   {
     "id": "3480044",
@@ -75274,8 +75320,9 @@
     "name": "Liz McKendry",
     "tmdbPersonId": 5648171,
     "knownForDepartment": "Acting",
-    "knownCredits": 1,
-    "tmdbUpdatedAt": "2026-09-20T16:19:15.538Z"
+    "knownCredits": 2,
+    "tmdbUpdatedAt": "2026-11-29T07:45:37.404Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:37.404Z"
   },
   {
     "id": "2137504",
@@ -79065,6 +79112,18 @@
     "knownForDepartment": "Acting",
     "knownCredits": 6,
     "tmdbUpdatedAt": "2026-09-21T13:00:29.056Z"
+  },
+  {
+    "id": "1992580",
+    "slug": "margo-davis",
+    "name": "Margo Davis",
+    "tmdbPersonId": 1992580,
+    "biography": "Margo Davis is an actress, known for The True Adventures of Wolfboy (2018), Cold Brook (2018) and Give & Take (2013).",
+    "gender": "Female",
+    "knownForDepartment": "Acting",
+    "knownCredits": 3,
+    "tmdbUpdatedAt": "2026-11-29T07:45:37.414Z",
+    "tmdbFetchedAt": "2026-11-29T07:45:37.414Z"
   },
   {
     "id": "2849756",
