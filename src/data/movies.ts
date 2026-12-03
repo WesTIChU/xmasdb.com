@@ -74981,9 +74981,9 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1754947",
       "imdb": "https://www.imdb.com/title/tt43674919/"
     },
-    "tmdbUpdatedAt": "2026-12-02T03:12:10.003Z",
+    "tmdbUpdatedAt": "2026-12-03T07:56:12.731Z",
     "premiereDate": "2026-12-19",
-    "tmdbFetchedAt": "2026-12-02T03:12:10.003Z",
+    "tmdbFetchedAt": "2026-12-03T07:56:12.731Z",
     "keywords": [
       {
         "name": "fake relationship",
@@ -74998,7 +74998,7 @@ export const MOVIES: Movie[] = [
       "value": "G",
       "country": "US",
       "source": "tmdb",
-      "lastConfirmedAt": "2026-12-02T03:12:10.003Z"
+      "lastConfirmedAt": "2026-12-03T07:56:12.731Z"
     }
   },
   {
@@ -148742,8 +148742,8 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1773286",
       "imdb": "https://www.imdb.com/title/tt46076619/"
     },
-    "tmdbUpdatedAt": "2026-12-02T03:12:10.996Z",
-    "tmdbFetchedAt": "2026-12-02T03:12:10.996Z",
+    "tmdbUpdatedAt": "2026-12-03T07:56:13.648Z",
+    "tmdbFetchedAt": "2026-12-03T07:56:13.648Z",
     "keywords": [
       {
         "name": "ornament",
@@ -148953,9 +148953,9 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1602653",
       "imdb": "https://www.imdb.com/title/tt39380754/"
     },
-    "tmdbUpdatedAt": "2026-12-02T03:12:11.691Z",
+    "tmdbUpdatedAt": "2026-12-03T07:56:14.387Z",
     "backdropUrl": "/images/backdrops/1602653.jpg",
-    "tmdbFetchedAt": "2026-12-02T03:12:11.691Z",
+    "tmdbFetchedAt": "2026-12-03T07:56:14.387Z",
     "keywords": [
       {
         "id": 4379,
@@ -149168,8 +149168,8 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1773280",
       "imdb": "https://www.imdb.com/title/tt46064715/"
     },
-    "tmdbUpdatedAt": "2026-12-02T03:12:12.099Z",
-    "tmdbFetchedAt": "2026-12-02T03:12:12.099Z",
+    "tmdbUpdatedAt": "2026-12-03T07:56:14.939Z",
+    "tmdbFetchedAt": "2026-12-03T07:56:14.939Z",
     "director": "Ali Liebert",
     "keywords": [
       {
@@ -149226,7 +149226,7 @@ export const MOVIES: Movie[] = [
     "brandId": "hallmark",
     "releaseDate": "2026-12-11",
     "premiereDate": "2026-12-11",
-    "synopsis": "A festive romance film",
+    "synopsis": "Rose arrives in Canterbury, England eager to spend the holidays with her childhood friend Asha as she leaves behind her hometown of Vienna, OH following the passing of her beloved Grandma Bud. Having first met in a children’s choir they went on to pursue careers as choir masters. choir master who has an unwavering allegiance to history and precedents. The boys’ choir always performs at the annual Christmas Eve concert in Canterbury Cathedral but Rose questions why the girls don’t have the opportunity. When the school’s headmistress decides the two choirs should compete against each other for the honor, they get to work to prepare their students. Along the way, their rivalry sparks a romance and these two seemingly opposites from opposite sides of the pond discover they may not be so different after all.",
     "posterUrl": "/images/posters/1733866.jpg",
     "cast": [
       {
@@ -149325,9 +149325,9 @@ export const MOVIES: Movie[] = [
     "links": {
       "tmdb": "https://www.themoviedb.org/movie/1733866"
     },
-    "tmdbUpdatedAt": "2026-12-02T03:12:12.753Z",
+    "tmdbUpdatedAt": "2026-12-03T07:56:15.655Z",
     "imdbId": "tt43750204",
-    "tmdbFetchedAt": "2026-12-02T03:12:12.753Z",
+    "tmdbFetchedAt": "2026-12-03T07:56:15.655Z",
     "keywords": [],
     "backdropUrl": "/images/backdrops/1733866.jpg"
   },
@@ -149471,8 +149471,8 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1773035",
       "imdb": "https://www.imdb.com/title/tt41783274/"
     },
-    "tmdbUpdatedAt": "2026-12-02T03:12:13.433Z",
-    "tmdbFetchedAt": "2026-12-02T03:12:13.433Z",
+    "tmdbUpdatedAt": "2026-12-03T07:56:16.383Z",
+    "tmdbFetchedAt": "2026-12-03T07:56:16.383Z",
     "alternativeTitles": [
       {
         "title": "A Christmas Through Your Eyes",
@@ -149593,9 +149593,9 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1773275",
       "imdb": "https://www.imdb.com/title/tt46076883/"
     },
-    "tmdbUpdatedAt": "2026-12-02T03:12:13.842Z",
+    "tmdbUpdatedAt": "2026-12-03T07:56:16.856Z",
     "director": "Jeff Beesley",
-    "tmdbFetchedAt": "2026-12-02T03:12:13.842Z",
+    "tmdbFetchedAt": "2026-12-03T07:56:16.856Z",
     "keywords": []
   },
   {
@@ -149722,8 +149722,8 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1773270",
       "imdb": "https://www.imdb.com/title/tt46076903/"
     },
-    "tmdbUpdatedAt": "2026-12-02T03:12:14.268Z",
-    "tmdbFetchedAt": "2026-12-02T03:12:14.268Z",
+    "tmdbUpdatedAt": "2026-12-03T07:56:17.351Z",
+    "tmdbFetchedAt": "2026-12-03T07:56:17.351Z",
     "keywords": [
       {
         "id": 11836,
@@ -149847,8 +149847,8 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1773266",
       "imdb": "https://www.imdb.com/title/tt46076921/"
     },
-    "tmdbUpdatedAt": "2026-12-02T03:12:15.534Z",
-    "tmdbFetchedAt": "2026-12-02T03:12:15.534Z",
+    "tmdbUpdatedAt": "2026-12-03T07:56:17.841Z",
+    "tmdbFetchedAt": "2026-12-03T07:56:17.841Z",
     "keywords": [
       {
         "id": 207317,
@@ -149975,8 +149975,8 @@ export const MOVIES: Movie[] = [
       "imdb": "https://www.imdb.com/title/tt46076940/"
     },
     "premiereDate": "2026-12-20",
-    "tmdbUpdatedAt": "2026-12-02T03:12:16.220Z",
-    "tmdbFetchedAt": "2026-12-02T03:12:16.220Z",
+    "tmdbUpdatedAt": "2026-12-03T07:56:18.611Z",
+    "tmdbFetchedAt": "2026-12-03T07:56:18.611Z",
     "alternativeTitles": [
       {
         "title": "Single at the Wedding",
@@ -168647,9 +168647,9 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-02T03:12:16.891Z",
+    "tmdbUpdatedAt": "2026-12-03T07:56:19.341Z",
     "premiereDate": "2026-12-13",
-    "tmdbFetchedAt": "2026-12-02T03:12:16.891Z",
+    "tmdbFetchedAt": "2026-12-03T07:56:19.341Z",
     "keywords": [],
     "backdropUrl": "/images/backdrops/1702318.jpg"
   },
@@ -168870,9 +168870,9 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-02T03:12:17.719Z",
+    "tmdbUpdatedAt": "2026-12-03T07:56:20.079Z",
     "premiereDate": "2026-12-03",
-    "tmdbFetchedAt": "2026-12-02T03:12:17.719Z",
+    "tmdbFetchedAt": "2026-12-03T07:56:20.079Z",
     "alternativeTitles": [
       {
         "title": "The Ornament Library",
@@ -168889,7 +168889,7 @@ export const MOVIES: Movie[] = [
       "value": "G",
       "country": "US",
       "source": "tmdb",
-      "lastConfirmedAt": "2026-12-02T03:12:17.719Z"
+      "lastConfirmedAt": "2026-12-03T07:56:20.079Z"
     },
     "backdropUrl": "/images/backdrops/1768108.jpg"
   },
@@ -171317,9 +171317,9 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-02T03:12:17.916Z",
+    "tmdbUpdatedAt": "2026-12-03T07:56:20.326Z",
     "premiereDate": "2026-12-12",
-    "tmdbFetchedAt": "2026-12-02T03:12:17.916Z",
+    "tmdbFetchedAt": "2026-12-03T07:56:20.326Z",
     "imdbId": "tt46668597",
     "keywords": [
       {
@@ -171645,9 +171645,9 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-02T03:12:18.637Z",
+    "tmdbUpdatedAt": "2026-12-03T07:56:21.041Z",
     "premiereDate": "2026-12-06",
-    "tmdbFetchedAt": "2026-12-02T03:12:18.637Z",
+    "tmdbFetchedAt": "2026-12-03T07:56:21.041Z",
     "alternativeTitles": [
       {
         "title": "A Culinary Christmas",
@@ -193806,8 +193806,8 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-02T03:12:18.834Z",
-    "tmdbFetchedAt": "2026-12-02T03:12:18.834Z",
+    "tmdbUpdatedAt": "2026-12-03T07:56:21.286Z",
+    "tmdbFetchedAt": "2026-12-03T07:56:21.286Z",
     "director": "Marni Banack",
     "premiereDate": "2026-12-03",
     "keywords": [
@@ -193940,8 +193940,8 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-02T03:12:19.256Z",
-    "tmdbFetchedAt": "2026-12-02T03:12:19.256Z",
+    "tmdbUpdatedAt": "2026-12-03T07:56:21.764Z",
+    "tmdbFetchedAt": "2026-12-03T07:56:21.764Z",
     "director": "Sean Stencil",
     "premiereDate": "2026-12-17",
     "keywords": [
@@ -199468,8 +199468,8 @@ export const MOVIES: Movie[] = [
     ],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-02T03:12:19.458Z",
-    "tmdbFetchedAt": "2026-12-02T03:12:19.458Z",
+    "tmdbUpdatedAt": "2026-12-03T07:56:22.048Z",
+    "tmdbFetchedAt": "2026-12-03T07:56:22.048Z",
     "premiereDate": "2026-12-05",
     "imdbId": "tt49763202",
     "keywords": [
@@ -199717,8 +199717,8 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-02T03:12:19.658Z",
-    "tmdbFetchedAt": "2026-12-02T03:12:19.658Z",
+    "tmdbUpdatedAt": "2026-12-03T07:56:22.292Z",
+    "tmdbFetchedAt": "2026-12-03T07:56:22.292Z",
     "premiereDate": "2026-12-06",
     "imdbId": "tt50360277"
   },
@@ -199785,8 +199785,8 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-02T03:12:19.836Z",
-    "tmdbFetchedAt": "2026-12-02T03:12:19.836Z",
+    "tmdbUpdatedAt": "2026-12-03T07:56:22.545Z",
+    "tmdbFetchedAt": "2026-12-03T07:56:22.545Z",
     "premiereDate": "2026-12-12",
     "imdbId": "tt50414162"
   },
@@ -199870,8 +199870,8 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-02T03:12:20.043Z",
-    "tmdbFetchedAt": "2026-12-02T03:12:20.043Z",
+    "tmdbUpdatedAt": "2026-12-03T07:56:22.812Z",
+    "tmdbFetchedAt": "2026-12-03T07:56:22.812Z",
     "premiereDate": "2026-12-12",
     "imdbId": "tt50414173"
   },
@@ -199935,8 +199935,8 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-02T03:12:20.246Z",
-    "tmdbFetchedAt": "2026-12-02T03:12:20.246Z",
+    "tmdbUpdatedAt": "2026-12-03T07:56:23.055Z",
+    "tmdbFetchedAt": "2026-12-03T07:56:23.055Z",
     "premiereDate": "2026-12-13",
     "imdbId": "tt50414384"
   },
@@ -200003,8 +200003,8 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-02T03:12:20.449Z",
-    "tmdbFetchedAt": "2026-12-02T03:12:20.449Z",
+    "tmdbUpdatedAt": "2026-12-03T07:56:23.295Z",
+    "tmdbFetchedAt": "2026-12-03T07:56:23.295Z",
     "premiereDate": "2026-12-19"
   },
   {
