@@ -74981,9 +74981,9 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1754947",
       "imdb": "https://www.imdb.com/title/tt43674919/"
     },
-    "tmdbUpdatedAt": "2026-12-06T20:45:48.885Z",
+    "tmdbUpdatedAt": "2026-12-07T08:40:47.967Z",
     "premiereDate": "2026-12-19",
-    "tmdbFetchedAt": "2026-12-06T20:45:48.885Z",
+    "tmdbFetchedAt": "2026-12-07T08:40:47.967Z",
     "keywords": [
       {
         "name": "fake relationship",
@@ -74998,7 +74998,7 @@ export const MOVIES: Movie[] = [
       "value": "G",
       "country": "US",
       "source": "tmdb",
-      "lastConfirmedAt": "2026-12-06T20:45:48.885Z"
+      "lastConfirmedAt": "2026-12-07T08:40:47.967Z"
     }
   },
   {
@@ -149176,14 +149176,14 @@ export const MOVIES: Movie[] = [
     ],
     "voteAverage": 0,
     "voteCount": 0,
-    "status": "coming-soon",
-    "isComingSoon": true,
+    "status": "collection",
+    "isComingSoon": false,
     "links": {
       "tmdb": "https://www.themoviedb.org/movie/1773280",
       "imdb": "https://www.imdb.com/title/tt46064715/"
     },
-    "tmdbUpdatedAt": "2026-12-06T20:45:49.940Z",
-    "tmdbFetchedAt": "2026-12-06T20:45:49.940Z",
+    "tmdbUpdatedAt": "2026-12-07T08:40:48.698Z",
+    "tmdbFetchedAt": "2026-12-07T08:40:48.698Z",
     "director": "Ali Liebert",
     "keywords": [
       {
@@ -149340,9 +149340,9 @@ export const MOVIES: Movie[] = [
     "links": {
       "tmdb": "https://www.themoviedb.org/movie/1733866"
     },
-    "tmdbUpdatedAt": "2026-12-06T20:45:50.709Z",
+    "tmdbUpdatedAt": "2026-12-07T08:40:49.188Z",
     "imdbId": "tt43750204",
-    "tmdbFetchedAt": "2026-12-06T20:45:50.709Z",
+    "tmdbFetchedAt": "2026-12-07T08:40:49.188Z",
     "keywords": [],
     "backdropUrl": "/images/backdrops/1733866.jpg"
   },
@@ -149486,8 +149486,8 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1773035",
       "imdb": "https://www.imdb.com/title/tt41783274/"
     },
-    "tmdbUpdatedAt": "2026-12-06T20:45:51.450Z",
-    "tmdbFetchedAt": "2026-12-06T20:45:51.450Z",
+    "tmdbUpdatedAt": "2026-12-07T08:40:49.722Z",
+    "tmdbFetchedAt": "2026-12-07T08:40:49.722Z",
     "alternativeTitles": [
       {
         "title": "A Christmas Through Your Eyes",
@@ -149608,9 +149608,9 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1773275",
       "imdb": "https://www.imdb.com/title/tt46076883/"
     },
-    "tmdbUpdatedAt": "2026-12-06T20:45:51.978Z",
+    "tmdbUpdatedAt": "2026-12-07T08:40:50.115Z",
     "director": "Jeff Beesley",
-    "tmdbFetchedAt": "2026-12-06T20:45:51.978Z",
+    "tmdbFetchedAt": "2026-12-07T08:40:50.115Z",
     "keywords": []
   },
   {
@@ -149737,8 +149737,8 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1773270",
       "imdb": "https://www.imdb.com/title/tt46076903/"
     },
-    "tmdbUpdatedAt": "2026-12-06T20:45:52.467Z",
-    "tmdbFetchedAt": "2026-12-06T20:45:52.467Z",
+    "tmdbUpdatedAt": "2026-12-07T08:40:50.458Z",
+    "tmdbFetchedAt": "2026-12-07T08:40:50.458Z",
     "keywords": [
       {
         "id": 11836,
@@ -149862,8 +149862,8 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1773266",
       "imdb": "https://www.imdb.com/title/tt46076921/"
     },
-    "tmdbUpdatedAt": "2026-12-06T20:45:53.251Z",
-    "tmdbFetchedAt": "2026-12-06T20:45:53.251Z",
+    "tmdbUpdatedAt": "2026-12-07T08:40:50.974Z",
+    "tmdbFetchedAt": "2026-12-07T08:40:50.974Z",
     "keywords": [
       {
         "id": 207317,
@@ -150005,8 +150005,8 @@ export const MOVIES: Movie[] = [
       "imdb": "https://www.imdb.com/title/tt46076940/"
     },
     "premiereDate": "2026-12-20",
-    "tmdbUpdatedAt": "2026-12-06T20:45:54.012Z",
-    "tmdbFetchedAt": "2026-12-06T20:45:54.012Z",
+    "tmdbUpdatedAt": "2026-12-07T08:40:51.481Z",
+    "tmdbFetchedAt": "2026-12-07T08:40:51.481Z",
     "alternativeTitles": [
       {
         "title": "Single at the Wedding",
@@ -168677,9 +168677,9 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-06T20:45:54.813Z",
+    "tmdbUpdatedAt": "2026-12-07T08:40:52.019Z",
     "premiereDate": "2026-12-13",
-    "tmdbFetchedAt": "2026-12-06T20:45:54.813Z",
+    "tmdbFetchedAt": "2026-12-07T08:40:52.019Z",
     "keywords": [],
     "backdropUrl": "/images/backdrops/1702318.jpg"
   },
@@ -171347,9 +171347,9 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-06T20:45:55.059Z",
+    "tmdbUpdatedAt": "2026-12-07T08:40:52.185Z",
     "premiereDate": "2026-12-12",
-    "tmdbFetchedAt": "2026-12-06T20:45:55.059Z",
+    "tmdbFetchedAt": "2026-12-07T08:40:52.185Z",
     "imdbId": "tt46668597",
     "keywords": [
       {
@@ -171613,8 +171613,8 @@ export const MOVIES: Movie[] = [
     "director": "Max McGuire",
     "tmdbId": 1682440,
     "imdbId": "tt38228065",
-    "isComingSoon": true,
-    "status": "coming-soon",
+    "isComingSoon": false,
+    "status": "collection",
     "originalTitle": "Christmas by the Spoonful",
     "genres": [
       {
@@ -171675,9 +171675,9 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-06T20:45:55.822Z",
+    "tmdbUpdatedAt": "2026-12-07T08:40:52.685Z",
     "premiereDate": "2026-12-06",
-    "tmdbFetchedAt": "2026-12-06T20:45:55.822Z",
+    "tmdbFetchedAt": "2026-12-07T08:40:52.685Z",
     "alternativeTitles": [
       {
         "title": "A Culinary Christmas",
@@ -193970,8 +193970,8 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-06T20:45:56.331Z",
-    "tmdbFetchedAt": "2026-12-06T20:45:56.331Z",
+    "tmdbUpdatedAt": "2026-12-07T08:40:53.010Z",
+    "tmdbFetchedAt": "2026-12-07T08:40:53.010Z",
     "director": "Sean Stencil",
     "premiereDate": "2026-12-17",
     "keywords": [
@@ -199729,8 +199729,8 @@ export const MOVIES: Movie[] = [
       }
     ],
     "tmdbId": 1799521,
-    "isComingSoon": true,
-    "status": "coming-soon",
+    "isComingSoon": false,
+    "status": "collection",
     "originalTitle": "Mending Hearts for Christmas",
     "runtimeMinutes": 88,
     "genres": [],
@@ -199747,8 +199747,8 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-06T20:45:56.573Z",
-    "tmdbFetchedAt": "2026-12-06T20:45:56.573Z",
+    "tmdbUpdatedAt": "2026-12-07T08:40:53.177Z",
+    "tmdbFetchedAt": "2026-12-07T08:40:53.177Z",
     "premiereDate": "2026-12-06",
     "imdbId": "tt50360277"
   },
@@ -199815,8 +199815,8 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-06T20:45:56.808Z",
-    "tmdbFetchedAt": "2026-12-06T20:45:56.808Z",
+    "tmdbUpdatedAt": "2026-12-07T08:40:53.344Z",
+    "tmdbFetchedAt": "2026-12-07T08:40:53.344Z",
     "premiereDate": "2026-12-12",
     "imdbId": "tt50414162"
   },
@@ -199900,8 +199900,8 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-06T20:45:57.041Z",
-    "tmdbFetchedAt": "2026-12-06T20:45:57.041Z",
+    "tmdbUpdatedAt": "2026-12-07T08:40:53.509Z",
+    "tmdbFetchedAt": "2026-12-07T08:40:53.509Z",
     "premiereDate": "2026-12-12",
     "imdbId": "tt50414173"
   },
@@ -199965,8 +199965,8 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-06T20:45:57.339Z",
-    "tmdbFetchedAt": "2026-12-06T20:45:57.339Z",
+    "tmdbUpdatedAt": "2026-12-07T08:40:53.673Z",
+    "tmdbFetchedAt": "2026-12-07T08:40:53.673Z",
     "premiereDate": "2026-12-13",
     "imdbId": "tt50414384"
   },
@@ -200033,8 +200033,8 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-06T20:45:57.573Z",
-    "tmdbFetchedAt": "2026-12-06T20:45:57.573Z",
+    "tmdbUpdatedAt": "2026-12-07T08:40:53.856Z",
+    "tmdbFetchedAt": "2026-12-07T08:40:53.856Z",
     "premiereDate": "2026-12-19"
   },
   {
