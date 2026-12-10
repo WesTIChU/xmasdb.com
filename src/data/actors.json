@@ -20700,6 +20700,16 @@
     "tmdbFetchedAt": "2026-10-15T08:29:36.436Z"
   },
   {
+    "id": "4315187",
+    "slug": "cecilia-franco",
+    "name": "Cecilia Franco",
+    "tmdbPersonId": 4315187,
+    "knownForDepartment": "Writing",
+    "knownCredits": 2,
+    "tmdbUpdatedAt": "2026-12-10T03:25:13.769Z",
+    "tmdbFetchedAt": "2026-12-10T03:25:13.769Z"
+  },
+  {
     "id": "2319893",
     "slug": "cecilia-lee",
     "name": "Cecilia Lee",
@@ -31103,6 +31113,16 @@
     "knownForDepartment": "Directing",
     "knownCredits": 79,
     "tmdbUpdatedAt": "2026-09-21T13:17:50.905Z"
+  },
+  {
+    "id": "4315188",
+    "slug": "david-zanardi",
+    "name": "David Zanardi",
+    "tmdbPersonId": 4315188,
+    "knownForDepartment": "Writing",
+    "knownCredits": 1,
+    "tmdbUpdatedAt": "2026-12-10T03:25:13.776Z",
+    "tmdbFetchedAt": "2026-12-10T03:25:13.776Z"
   },
   {
     "id": "david-paul-grove",

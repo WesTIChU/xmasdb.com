@@ -74868,7 +74868,7 @@ export const MOVIES: Movie[] = [
     "releaseDate": "2026-12-19",
     "runtimeMinutes": 84,
     "synopsis": "Natasha Lloyd has built a unique business helping clients locate thoughtful, one-of-a-kind gifts for the people they love. When overworked surgeon Ryan Bartlett finds himself tasked with purchasing meaningful Christmas gifts for his entire family, he hires Natasha for help. To uncover the perfect presents, Natasha agrees to pose as Ryan’s girlfriend and spend the holiday season getting to know his family. What begins as a professional arrangement soon becomes something much more as Natasha discovers the true meaning of family, belonging, and love at Christmas.",
-    "posterUrl": "",
+    "posterUrl": "/images/posters/1754947.jpg",
     "cast": [
       {
         "actorId": "111920",
@@ -74981,9 +74981,9 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1754947",
       "imdb": "https://www.imdb.com/title/tt43674919/"
     },
-    "tmdbUpdatedAt": "2026-12-09T11:45:47.499Z",
+    "tmdbUpdatedAt": "2026-12-10T03:25:02.551Z",
     "premiereDate": "2026-12-19",
-    "tmdbFetchedAt": "2026-12-09T11:45:47.499Z",
+    "tmdbFetchedAt": "2026-12-10T03:25:02.551Z",
     "keywords": [
       {
         "name": "fake relationship",
@@ -74998,8 +74998,9 @@ export const MOVIES: Movie[] = [
       "value": "G",
       "country": "US",
       "source": "tmdb",
-      "lastConfirmedAt": "2026-12-09T11:45:47.499Z"
-    }
+      "lastConfirmedAt": "2026-12-10T03:25:02.551Z"
+    },
+    "backdropUrl": "/images/backdrops/1754947.jpg"
   },
   {
     "id": "gaf-2026-christmas-at-moose-lake",
@@ -149340,9 +149341,9 @@ export const MOVIES: Movie[] = [
     "links": {
       "tmdb": "https://www.themoviedb.org/movie/1733866"
     },
-    "tmdbUpdatedAt": "2026-12-09T11:45:48.293Z",
+    "tmdbUpdatedAt": "2026-12-10T03:25:03.321Z",
     "imdbId": "tt43750204",
-    "tmdbFetchedAt": "2026-12-09T11:45:48.293Z",
+    "tmdbFetchedAt": "2026-12-10T03:25:03.321Z",
     "keywords": [],
     "backdropUrl": "/images/backdrops/1733866.jpg"
   },
@@ -149486,8 +149487,8 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1773035",
       "imdb": "https://www.imdb.com/title/tt41783274/"
     },
-    "tmdbUpdatedAt": "2026-12-09T11:45:48.820Z",
-    "tmdbFetchedAt": "2026-12-09T11:45:48.820Z",
+    "tmdbUpdatedAt": "2026-12-10T03:25:04.029Z",
+    "tmdbFetchedAt": "2026-12-10T03:25:04.029Z",
     "alternativeTitles": [
       {
         "title": "A Christmas Through Your Eyes",
@@ -149608,9 +149609,9 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1773275",
       "imdb": "https://www.imdb.com/title/tt46076883/"
     },
-    "tmdbUpdatedAt": "2026-12-09T11:45:49.159Z",
+    "tmdbUpdatedAt": "2026-12-10T03:25:04.528Z",
     "director": "Jeff Beesley",
-    "tmdbFetchedAt": "2026-12-09T11:45:49.159Z",
+    "tmdbFetchedAt": "2026-12-10T03:25:04.528Z",
     "keywords": []
   },
   {
@@ -149737,8 +149738,8 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1773270",
       "imdb": "https://www.imdb.com/title/tt46076903/"
     },
-    "tmdbUpdatedAt": "2026-12-09T11:45:49.526Z",
-    "tmdbFetchedAt": "2026-12-09T11:45:49.526Z",
+    "tmdbUpdatedAt": "2026-12-10T03:25:05.071Z",
+    "tmdbFetchedAt": "2026-12-10T03:25:05.071Z",
     "keywords": [
       {
         "id": 11836,
@@ -149862,8 +149863,8 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1773266",
       "imdb": "https://www.imdb.com/title/tt46076921/"
     },
-    "tmdbUpdatedAt": "2026-12-09T11:45:50.077Z",
-    "tmdbFetchedAt": "2026-12-09T11:45:50.077Z",
+    "tmdbUpdatedAt": "2026-12-10T03:25:05.865Z",
+    "tmdbFetchedAt": "2026-12-10T03:25:05.865Z",
     "keywords": [
       {
         "id": 207317,
@@ -150005,8 +150006,8 @@ export const MOVIES: Movie[] = [
       "imdb": "https://www.imdb.com/title/tt46076940/"
     },
     "premiereDate": "2026-12-20",
-    "tmdbUpdatedAt": "2026-12-09T11:45:50.617Z",
-    "tmdbFetchedAt": "2026-12-09T11:45:50.617Z",
+    "tmdbUpdatedAt": "2026-12-10T03:25:08.777Z",
+    "tmdbFetchedAt": "2026-12-10T03:25:08.777Z",
     "alternativeTitles": [
       {
         "title": "Single at the Wedding",
@@ -168677,9 +168678,9 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-09T11:45:51.143Z",
+    "tmdbUpdatedAt": "2026-12-10T03:25:09.512Z",
     "premiereDate": "2026-12-13",
-    "tmdbFetchedAt": "2026-12-09T11:45:51.143Z",
+    "tmdbFetchedAt": "2026-12-10T03:25:09.512Z",
     "keywords": [],
     "backdropUrl": "/images/backdrops/1702318.jpg"
   },
@@ -171347,9 +171348,9 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-09T11:45:51.320Z",
+    "tmdbUpdatedAt": "2026-12-10T03:25:09.759Z",
     "premiereDate": "2026-12-12",
-    "tmdbFetchedAt": "2026-12-09T11:45:51.320Z",
+    "tmdbFetchedAt": "2026-12-10T03:25:09.759Z",
     "imdbId": "tt46668597",
     "keywords": [
       {
@@ -193970,8 +193971,8 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-09T11:45:51.701Z",
-    "tmdbFetchedAt": "2026-12-09T11:45:51.701Z",
+    "tmdbUpdatedAt": "2026-12-10T03:25:10.259Z",
+    "tmdbFetchedAt": "2026-12-10T03:25:10.259Z",
     "director": "Sean Stencil",
     "premiereDate": "2026-12-17",
     "keywords": [
@@ -199811,24 +199812,46 @@ export const MOVIES: Movie[] = [
         "note": "Lifetime"
       }
     ],
-    "crew": [],
+    "crew": [
+      {
+        "id": 4315187,
+        "name": "Cecilia Franco",
+        "job": "Writer",
+        "department": "Writing",
+        "creditId": "6b19e86237557ddf88b120b6"
+      },
+      {
+        "id": 3267726,
+        "name": "W. Stewart",
+        "job": "Writer",
+        "department": "Writing",
+        "creditId": "6b19e8685a1be0162fdcff2a"
+      },
+      {
+        "id": 4315188,
+        "name": "David Zanardi",
+        "job": "Writer",
+        "department": "Writing",
+        "creditId": "6b19e86cf5e4c96ef6dcff4a"
+      }
+    ],
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-09T11:45:51.872Z",
-    "tmdbFetchedAt": "2026-12-09T11:45:51.872Z",
+    "tmdbUpdatedAt": "2026-12-10T03:25:10.503Z",
+    "tmdbFetchedAt": "2026-12-10T03:25:10.503Z",
     "premiereDate": "2026-12-12",
     "imdbId": "tt50414162"
   },
   {
     "id": "lifetime-2026-an-inseparable-christmas",
     "slug": "an-inseparable-christmas",
-    "title": "An Inseparable Christmas",
+    "title": "A Very Merry Detour",
     "year": 2026,
     "brandId": "lifetime",
     "releaseDate": "2026-12-12",
     "synopsis": "Two lifelong friends embark on a hometown holiday walking tour that leads to unexpected romantic possibilities with a former travel crush and a recently divorced neighbor.",
-    "posterUrl": "",
+    "posterUrl": "/images/posters/1799525.jpg",
     "cast": [
       {
         "actorId": "1355149",
@@ -199871,7 +199894,7 @@ export const MOVIES: Movie[] = [
     "tmdbId": 1799525,
     "isComingSoon": true,
     "status": "coming-soon",
-    "originalTitle": "An Inseparable Christmas",
+    "originalTitle": "A Very Merry Detour",
     "runtimeMinutes": 88,
     "genres": [
       {
@@ -199900,10 +199923,17 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-09T11:45:52.041Z",
-    "tmdbFetchedAt": "2026-12-09T11:45:52.041Z",
+    "tmdbUpdatedAt": "2026-12-10T03:25:12.971Z",
+    "tmdbFetchedAt": "2026-12-10T03:25:12.971Z",
     "premiereDate": "2026-12-12",
-    "imdbId": "tt50414173"
+    "imdbId": "tt50414173",
+    "alternativeTitles": [
+      {
+        "title": "An Inseparable Christmas",
+        "country": "US"
+      }
+    ],
+    "backdropUrl": "/images/backdrops/1799525.jpg"
   },
   {
     "id": "lifetime-2026-a-second-chance-christmas-letter",
@@ -199965,8 +199995,8 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-09T11:45:52.214Z",
-    "tmdbFetchedAt": "2026-12-09T11:45:52.214Z",
+    "tmdbUpdatedAt": "2026-12-10T03:25:13.221Z",
+    "tmdbFetchedAt": "2026-12-10T03:25:13.221Z",
     "premiereDate": "2026-12-13",
     "imdbId": "tt50414384"
   },
@@ -200034,7 +200064,7 @@ export const MOVIES: Movie[] = [
     "voteAverage": 0,
     "voteCount": 0,
     "tmdbUpdatedAt": "2026-12-09T11:45:52.385Z",
-    "tmdbFetchedAt": "2026-12-09T11:45:52.385Z",
+    "tmdbFetchedAt": "2026-12-10T03:25:13.465Z",
     "premiereDate": "2026-12-19"
   },
   {
