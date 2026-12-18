@@ -210,7 +210,14 @@ async function main() {
     await execFileAsync('npm', ['run', 'build'], { cwd: process.cwd() });
   }
   activeRun = undefined;
-  if (failures.length > 0 || peopleResult.failures.length > 0) process.exitCode = 1;
+  // Persist successful catalogue updates even when individual TMDB movie records are unavailable.
+  // The refresh report and health history still record these failures as PARTIAL.
+  const allMoviesFailed = targets.length > 0 && successfulMovies.length === 0;
+  if (allMoviesFailed || peopleResult.failures.length > 0) {
+    process.exitCode = 1;
+  } else if (failures.length > 0) {
+    console.warn(`[TMDB Refresh] Partial refresh: ${successfulMovies.length}/${targets.length} movies refreshed. Existing metadata retained for ${failures.length} failed movies.`);
+  }
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
