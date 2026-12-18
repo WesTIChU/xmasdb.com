@@ -47841,6 +47841,16 @@
     "tmdbFetchedAt": "2026-10-02T17:46:23.306Z"
   },
   {
+    "id": "2681080",
+    "slug": "holly-bridges",
+    "name": "Holly Bridges",
+    "tmdbPersonId": 2681080,
+    "knownForDepartment": "Acting",
+    "knownCredits": 1,
+    "tmdbUpdatedAt": "2026-12-18T05:56:42.353Z",
+    "tmdbFetchedAt": "2026-12-18T05:56:42.353Z"
+  },
+  {
     "id": "holly-butler-dance",
     "slug": "holly-butler-dance",
     "name": "Holly Butler Dance",
@@ -49107,6 +49117,23 @@
     "knownForDepartment": "Directing",
     "knownCredits": 9,
     "tmdbUpdatedAt": "2026-09-21T12:59:08.234Z"
+  },
+  {
+    "id": "4345532",
+    "slug": "isabella-astbury",
+    "name": "Isabella Astbury",
+    "tmdbPersonId": 4345532,
+    "photoUrl": "/images/people/4345532.webp",
+    "profileUrl": "/images/people/4345532.webp",
+    "placeOfBirth": "Blackpool, England",
+    "biography": "Isabella Astbury was born in Blackpool, England, in 2014.\n\nIsabella's love for filmmaking began at age four when she watched 'E.T. the Extra-Terrestrial.' The film's magic sparked her dream of becoming a part of the world of cinema. In 2017, Isabella took a bold step in her journey by moving to Canada. Today, she calls both Canada and the UK home, holding citizenship for both countries to pursue her acting career and also hoping to land a role in the US.\n\nIsabella's acting journey started with her role in the short film \"Seabreeze,\" where she showcased her passion for the craft at a young age of 6. Isabella made her mark at Monologue Slam Canada during Covid pandemic, winning three times from 2020 to 2022, establishing herself in the Canadian acting scene. In 2022, Isabella excelled on the global stage at the World Monologue Slam, earning first place in the judges' choice and a Silver Award.\n\nIsabella continues to improve her skills with training at the LeBlanc School of Acting as well as other international coaches\n\n- IMDb mini biography by: Sabrina Astbury",
+    "imdbPersonId": "nm11827441",
+    "gender": "Female",
+    "knownForDepartment": "Acting",
+    "knownCredits": 12,
+    "instagramId": "isabellaastbury",
+    "tmdbUpdatedAt": "2026-12-18T05:56:42.669Z",
+    "tmdbFetchedAt": "2026-12-18T05:56:42.669Z"
   },
   {
     "id": "isabella-giannulli",
@@ -103481,6 +103508,21 @@
     "tmdbFetchedAt": "2026-10-05T08:18:52.285Z"
   },
   {
+    "id": "6735176",
+    "slug": "rosie-houlihan-jong",
+    "name": "Rosie Houlihan-Jong",
+    "tmdbPersonId": 6735176,
+    "photoUrl": "/images/people/6735176.webp",
+    "profileUrl": "/images/people/6735176.webp",
+    "imdbPersonId": "nm19014932",
+    "gender": "Female",
+    "knownForDepartment": "Acting",
+    "knownCredits": 1,
+    "instagramId": "rosie.hj.creative",
+    "tmdbUpdatedAt": "2026-12-18T05:56:42.608Z",
+    "tmdbFetchedAt": "2026-12-18T05:56:42.608Z"
+  },
+  {
     "tmdbPersonId": 3614192,
     "name": "Rosie Okumura",
     "knownForDepartment": "Acting",
@@ -106921,6 +106963,19 @@
     "knownForDepartment": "Acting",
     "knownCredits": 4,
     "tmdbUpdatedAt": "2026-09-20T16:17:44.732Z"
+  },
+  {
+    "id": "4646862",
+    "slug": "savannah-bangoura",
+    "name": "Savannah Bangoura",
+    "tmdbPersonId": 4646862,
+    "photoUrl": "/images/people/4646862.webp",
+    "profileUrl": "/images/people/4646862.webp",
+    "gender": "Female",
+    "knownForDepartment": "Acting",
+    "knownCredits": 4,
+    "tmdbUpdatedAt": "2026-12-18T05:56:42.707Z",
+    "tmdbFetchedAt": "2026-12-18T05:56:42.707Z"
   },
   {
     "id": "savannah-meyer",
@@ -120622,8 +120677,9 @@
     "imdbPersonId": "nm0814552",
     "gender": "Female",
     "knownForDepartment": "Acting",
-    "knownCredits": 116,
-    "tmdbUpdatedAt": "2026-09-20T16:18:44.716Z"
+    "knownCredits": 121,
+    "tmdbUpdatedAt": "2026-12-18T05:56:42.762Z",
+    "tmdbFetchedAt": "2026-12-18T05:56:42.762Z"
   },
   {
     "id": "1252869",

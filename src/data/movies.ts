@@ -74981,9 +74981,9 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1754947",
       "imdb": "https://www.imdb.com/title/tt43674919/"
     },
-    "tmdbUpdatedAt": "2026-12-10T03:25:02.551Z",
+    "tmdbUpdatedAt": "2026-12-18T05:56:34.929Z",
     "premiereDate": "2026-12-19",
-    "tmdbFetchedAt": "2026-12-10T03:25:02.551Z",
+    "tmdbFetchedAt": "2026-12-18T05:56:34.929Z",
     "keywords": [
       {
         "name": "fake relationship",
@@ -74998,7 +74998,7 @@ export const MOVIES: Movie[] = [
       "value": "G",
       "country": "US",
       "source": "tmdb",
-      "lastConfirmedAt": "2026-12-10T03:25:02.551Z"
+      "lastConfirmedAt": "2026-12-18T05:56:34.929Z"
     },
     "backdropUrl": "/images/backdrops/1754947.jpg"
   },
@@ -149242,7 +149242,7 @@ export const MOVIES: Movie[] = [
     "brandId": "hallmark",
     "releaseDate": "2026-12-11",
     "premiereDate": "2026-12-11",
-    "synopsis": "Rose arrives in Canterbury, England eager to spend the holidays with her childhood friend Asha as she leaves behind her hometown of Vienna, OH following the passing of her beloved Grandma Bud. Having first met in a children’s choir they went on to pursue careers as choir masters. choir master who has an unwavering allegiance to history and precedents. The boys’ choir always performs at the annual Christmas Eve concert in Canterbury Cathedral but Rose questions why the girls don’t have the opportunity. When the school’s headmistress decides the two choirs should compete against each other for the honor, they get to work to prepare their students. Along the way, their rivalry sparks a romance and these two seemingly opposites from opposite sides of the pond discover they may not be so different after all.",
+    "synopsis": "While visiting Canterbury for Christmas, an American choir director finds herself falling for a traditionalist boys' choir master as their choirs compete to perform at the cathedral's annual Christmas Eve concert.",
     "posterUrl": "/images/posters/1733866.jpg",
     "cast": [
       {
@@ -149273,6 +149273,15 @@ export const MOVIES: Movie[] = [
         "tmdbPersonId": 1891226,
         "profileUrl": "/images/people/1891226.webp",
         "order": 2
+      },
+      {
+        "actorId": "6735176",
+        "name": "Rosie Houlihan-Jong",
+        "character": "Georgiana",
+        "slug": "rosie-houlihan-jong",
+        "tmdbPersonId": 6735176,
+        "profileUrl": "/images/people/6735176.webp",
+        "order": 3
       }
     ],
     "director": "Shamim Sarif",
@@ -149334,16 +149343,16 @@ export const MOVIES: Movie[] = [
         "creditId": "6af04ace065bbac58a57ebb2"
       }
     ],
-    "voteAverage": 0,
-    "voteCount": 0,
-    "status": "coming-soon",
-    "isComingSoon": true,
+    "voteAverage": 9,
+    "voteCount": 2,
+    "status": "collection",
+    "isComingSoon": false,
     "links": {
       "tmdb": "https://www.themoviedb.org/movie/1733866"
     },
-    "tmdbUpdatedAt": "2026-12-10T03:25:03.321Z",
+    "tmdbUpdatedAt": "2026-12-18T05:56:35.636Z",
     "imdbId": "tt43750204",
-    "tmdbFetchedAt": "2026-12-10T03:25:03.321Z",
+    "tmdbFetchedAt": "2026-12-18T05:56:35.636Z",
     "keywords": [],
     "backdropUrl": "/images/backdrops/1733866.jpg"
   },
@@ -149387,23 +149396,13 @@ export const MOVIES: Movie[] = [
         "order": 2
       },
       {
-        "actorId": "1252869",
-        "name": "Veena Sud",
-        "character": "Fran",
-        "slug": "veena-sud",
-        "tmdbPersonId": 1252869,
-        "profileUrl": "/images/people/1252869.webp",
-        "order": 3,
-        "birthday": "1967-06-25"
-      },
-      {
         "actorId": "61187",
         "name": "Daniel Bacon",
         "character": "Cyril",
         "slug": "daniel-bacon",
         "tmdbPersonId": 61187,
         "profileUrl": "/images/people/61187.webp",
-        "order": 4,
+        "order": 3,
         "birthday": "1970-10-30"
       },
       {
@@ -149413,7 +149412,7 @@ export const MOVIES: Movie[] = [
         "slug": "amanda-khan",
         "tmdbPersonId": 2393639,
         "profileUrl": "/images/people/2393639.webp",
-        "order": 5
+        "order": 4
       },
       {
         "actorId": "2318768",
@@ -149422,7 +149421,7 @@ export const MOVIES: Movie[] = [
         "slug": "baraka-rahmani",
         "tmdbPersonId": 2318768,
         "profileUrl": "/images/people/2318768.webp",
-        "order": 6
+        "order": 5
       },
       {
         "actorId": "6520961",
@@ -149430,7 +149429,36 @@ export const MOVIES: Movie[] = [
         "character": "Astrid",
         "slug": "eva-zuill-smith",
         "tmdbPersonId": 6520961,
-        "order": 7
+        "order": 6
+      },
+      {
+        "actorId": "62909",
+        "name": "Paul Campbell",
+        "character": "Man",
+        "slug": "paul-campbell",
+        "tmdbPersonId": 62909,
+        "profileUrl": "/images/people/62909.webp",
+        "order": 7,
+        "birthday": "1979-06-22"
+      },
+      {
+        "actorId": "122888",
+        "name": "Ashley Williams",
+        "character": "Woman",
+        "slug": "ashley-williams",
+        "tmdbPersonId": 122888,
+        "profileUrl": "/images/people/122888.webp",
+        "order": 8,
+        "birthday": "1978-11-12"
+      },
+      {
+        "actorId": "63563",
+        "name": "Veena Sood",
+        "character": "Fran",
+        "slug": "veena-sood",
+        "tmdbPersonId": 63563,
+        "profileUrl": "/images/people/63563.webp",
+        "order": 9
       }
     ],
     "director": "Peter Benson",
@@ -149479,16 +149507,16 @@ export const MOVIES: Movie[] = [
         "creditId": "6abfe619f01554a8246564be"
       }
     ],
-    "voteAverage": 0,
-    "voteCount": 0,
-    "status": "coming-soon",
-    "isComingSoon": true,
+    "voteAverage": 6,
+    "voteCount": 2,
+    "status": "collection",
+    "isComingSoon": false,
     "links": {
       "tmdb": "https://www.themoviedb.org/movie/1773035",
       "imdb": "https://www.imdb.com/title/tt41783274/"
     },
-    "tmdbUpdatedAt": "2026-12-10T03:25:04.029Z",
-    "tmdbFetchedAt": "2026-12-10T03:25:04.029Z",
+    "tmdbUpdatedAt": "2026-12-18T05:56:36.363Z",
+    "tmdbFetchedAt": "2026-12-18T05:56:36.363Z",
     "alternativeTitles": [
       {
         "title": "A Christmas Through Your Eyes",
@@ -149517,7 +149545,8 @@ export const MOVIES: Movie[] = [
         "name": "comedy"
       }
     ],
-    "backdropUrl": "/images/backdrops/1773035.jpg"
+    "backdropUrl": "/images/backdrops/1773035.jpg",
+    "runtimeMinutes": 84
   },
   {
     "id": "hallmark-2026-noelle-nomads",
@@ -149527,7 +149556,7 @@ export const MOVIES: Movie[] = [
     "brandId": "hallmark",
     "releaseDate": "2026-12-13",
     "premiereDate": "2026-12-13",
-    "synopsis": "Before they can embark on their luxurious Hawaiian holiday, uptight sports medicine physician Joseph and his daughter Annie must first begrudgingly make a pit stop at a remote campground and deliver a package from his late father to a mysterious person named Birdie. Their plans are derailed when Joseph accidentally crashes into free-spirited Nora's RV at a rest stop. Things go from bad to worse when they not only fail to find the elusive Birdie, but their ancient Winnebago breaks down as well. Forced to spend the next few days at the campground while they wait for replacement parts, Nora introduces Joseph and Annie to the eccentric campers who lovingly dub themselves the Nomads. The embers of romance begin to glow as Nora shows Joseph how to embrace the freedom of camp life. When the mystery of who Birdie is becomes clearer and the much-awaited parts arrive, allowing Joseph and Annie to finally make their Hawaiian getaway,",
+    "synopsis": "Stranded at a remote campground with his daughter, an uptight physician falls for a free-spirited woman who teaches him to embrace a simpler life.",
     "posterUrl": "/images/posters/1773275.jpg",
     "cast": [
       {
@@ -149603,16 +149632,17 @@ export const MOVIES: Movie[] = [
     ],
     "voteAverage": 0,
     "voteCount": 0,
-    "status": "coming-soon",
-    "isComingSoon": true,
+    "status": "collection",
+    "isComingSoon": false,
     "links": {
       "tmdb": "https://www.themoviedb.org/movie/1773275",
       "imdb": "https://www.imdb.com/title/tt46076883/"
     },
-    "tmdbUpdatedAt": "2026-12-10T03:25:04.528Z",
+    "tmdbUpdatedAt": "2026-12-18T05:56:37.049Z",
     "director": "Jeff Beesley",
-    "tmdbFetchedAt": "2026-12-10T03:25:04.528Z",
-    "keywords": []
+    "tmdbFetchedAt": "2026-12-18T05:56:37.049Z",
+    "keywords": [],
+    "backdropUrl": "/images/backdrops/1773275.jpg"
   },
   {
     "id": "hallmark-2026-hearts-all-aglow",
@@ -149738,8 +149768,8 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1773270",
       "imdb": "https://www.imdb.com/title/tt46076903/"
     },
-    "tmdbUpdatedAt": "2026-12-10T03:25:05.071Z",
-    "tmdbFetchedAt": "2026-12-10T03:25:05.071Z",
+    "tmdbUpdatedAt": "2026-12-18T05:56:37.727Z",
+    "tmdbFetchedAt": "2026-12-18T05:56:37.727Z",
     "keywords": [
       {
         "id": 11836,
@@ -149762,7 +149792,8 @@ export const MOVIES: Movie[] = [
         "name": "nat king cole"
       }
     ],
-    "director": "Roger M. Bobb"
+    "director": "Roger M. Bobb",
+    "backdropUrl": "/images/backdrops/1773270.jpg"
   },
   {
     "id": "hallmark-2026-barking-all-the-way",
@@ -149863,8 +149894,8 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1773266",
       "imdb": "https://www.imdb.com/title/tt46076921/"
     },
-    "tmdbUpdatedAt": "2026-12-10T03:25:05.865Z",
-    "tmdbFetchedAt": "2026-12-10T03:25:05.865Z",
+    "tmdbUpdatedAt": "2026-12-18T05:56:38.430Z",
+    "tmdbFetchedAt": "2026-12-18T05:56:38.430Z",
     "keywords": [
       {
         "id": 207317,
@@ -150006,8 +150037,8 @@ export const MOVIES: Movie[] = [
       "imdb": "https://www.imdb.com/title/tt46076940/"
     },
     "premiereDate": "2026-12-20",
-    "tmdbUpdatedAt": "2026-12-10T03:25:08.777Z",
-    "tmdbFetchedAt": "2026-12-10T03:25:08.777Z",
+    "tmdbUpdatedAt": "2026-12-18T05:56:39.120Z",
+    "tmdbFetchedAt": "2026-12-18T05:56:39.120Z",
     "alternativeTitles": [
       {
         "title": "Single at the Wedding",
@@ -168631,8 +168662,8 @@ export const MOVIES: Movie[] = [
     "director": "Kelly Edwards",
     "tmdbId": 1702318,
     "imdbId": "tt38973069",
-    "isComingSoon": true,
-    "status": "coming-soon",
+    "isComingSoon": false,
+    "status": "collection",
     "originalTitle": "A Very Evergreen Christmas",
     "runtimeMinutes": 84,
     "genres": [
@@ -168676,11 +168707,11 @@ export const MOVIES: Movie[] = [
       }
     ],
     "trailers": [],
-    "voteAverage": 0,
-    "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-10T03:25:09.512Z",
+    "voteAverage": 4,
+    "voteCount": 1,
+    "tmdbUpdatedAt": "2026-12-18T05:56:39.787Z",
     "premiereDate": "2026-12-13",
-    "tmdbFetchedAt": "2026-12-10T03:25:09.512Z",
+    "tmdbFetchedAt": "2026-12-18T05:56:39.787Z",
     "keywords": [],
     "backdropUrl": "/images/backdrops/1702318.jpg"
   },
@@ -171310,8 +171341,8 @@ export const MOVIES: Movie[] = [
       }
     ],
     "tmdbId": 1776687,
-    "isComingSoon": true,
-    "status": "coming-soon",
+    "isComingSoon": false,
+    "status": "collection",
     "originalTitle": "Making Christmas Bright",
     "genres": [
       {
@@ -171348,9 +171379,9 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-10T03:25:09.759Z",
+    "tmdbUpdatedAt": "2026-12-18T05:56:39.952Z",
     "premiereDate": "2026-12-12",
-    "tmdbFetchedAt": "2026-12-10T03:25:09.759Z",
+    "tmdbFetchedAt": "2026-12-18T05:56:39.952Z",
     "imdbId": "tt46668597",
     "keywords": [
       {
@@ -193929,8 +193960,8 @@ export const MOVIES: Movie[] = [
     ],
     "tmdbId": 1786205,
     "imdbId": "tt43619698",
-    "isComingSoon": true,
-    "status": "coming-soon",
+    "isComingSoon": false,
+    "status": "collection",
     "originalTitle": "The Christmas Treehouse",
     "runtimeMinutes": 87,
     "genres": [
@@ -193971,8 +194002,8 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-10T03:25:10.259Z",
-    "tmdbFetchedAt": "2026-12-10T03:25:10.259Z",
+    "tmdbUpdatedAt": "2026-12-18T05:56:40.376Z",
+    "tmdbFetchedAt": "2026-12-18T05:56:40.376Z",
     "director": "Sean Stencil",
     "premiereDate": "2026-12-17",
     "keywords": [
@@ -199761,7 +199792,7 @@ export const MOVIES: Movie[] = [
     "brandId": "lifetime",
     "releaseDate": "2026-12-12",
     "synopsis": "A widowed sociology professor travels to Mexico following her son's surprise elopement and falls for the bride's godfather, a tech CEO who moonlights as a Lucha Libre wrestler.",
-    "posterUrl": "",
+    "posterUrl": "/images/posters/1799524.jpg",
     "cast": [
       {
         "actorId": "4758",
@@ -199785,8 +199816,8 @@ export const MOVIES: Movie[] = [
       }
     ],
     "tmdbId": 1799524,
-    "isComingSoon": true,
-    "status": "coming-soon",
+    "isComingSoon": false,
+    "status": "collection",
     "originalTitle": "Mistletoe in Mexico",
     "runtimeMinutes": 88,
     "genres": [
@@ -199838,10 +199869,11 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-10T03:25:10.503Z",
-    "tmdbFetchedAt": "2026-12-10T03:25:10.503Z",
+    "tmdbUpdatedAt": "2026-12-18T05:56:41.061Z",
+    "tmdbFetchedAt": "2026-12-18T05:56:41.061Z",
     "premiereDate": "2026-12-12",
-    "imdbId": "tt50414162"
+    "imdbId": "tt50414162",
+    "backdropUrl": "/images/backdrops/1799524.jpg"
   },
   {
     "id": "lifetime-2026-an-inseparable-christmas",
@@ -199856,7 +199888,7 @@ export const MOVIES: Movie[] = [
       {
         "actorId": "1355149",
         "name": "Rebecca Dalton",
-        "character": "",
+        "character": "Abbie",
         "slug": "rebecca-dalton",
         "tmdbPersonId": 1355149,
         "profileUrl": "/images/people/1355149.webp",
@@ -199866,7 +199898,7 @@ export const MOVIES: Movie[] = [
       {
         "actorId": "2911070",
         "name": "Jinesea Bianca Lewis",
-        "character": "",
+        "character": "Sam",
         "slug": "jinesea-bianca-lewis",
         "tmdbPersonId": 2911070,
         "profileUrl": "/images/people/2911070.webp",
@@ -199875,7 +199907,7 @@ export const MOVIES: Movie[] = [
       {
         "actorId": "6554579",
         "name": "Nicolas Nondono",
-        "character": "",
+        "character": "Wes",
         "slug": "nicolas-nondono",
         "tmdbPersonId": 6554579,
         "order": 2
@@ -199883,17 +199915,43 @@ export const MOVIES: Movie[] = [
       {
         "actorId": "1646611",
         "name": "Dennis Andres",
-        "character": "",
+        "character": "David",
         "slug": "dennis-andres",
         "tmdbPersonId": 1646611,
         "profileUrl": "/images/people/1646611.webp",
         "order": 3,
         "birthday": "1987-06-23"
+      },
+      {
+        "actorId": "4345532",
+        "name": "Isabella Astbury",
+        "character": "Lila",
+        "slug": "isabella-astbury",
+        "tmdbPersonId": 4345532,
+        "profileUrl": "/images/people/4345532.webp",
+        "order": 4
+      },
+      {
+        "actorId": "2681080",
+        "name": "Holly Bridges",
+        "character": "Beth",
+        "slug": "holly-bridges",
+        "tmdbPersonId": 2681080,
+        "order": 5
+      },
+      {
+        "actorId": "4646862",
+        "name": "Savannah Bangoura",
+        "character": "Hostess",
+        "slug": "savannah-bangoura",
+        "tmdbPersonId": 4646862,
+        "profileUrl": "/images/people/4646862.webp",
+        "order": 6
       }
     ],
     "tmdbId": 1799525,
-    "isComingSoon": true,
-    "status": "coming-soon",
+    "isComingSoon": false,
+    "status": "collection",
     "originalTitle": "A Very Merry Detour",
     "runtimeMinutes": 88,
     "genres": [
@@ -199919,12 +199977,29 @@ export const MOVIES: Movie[] = [
         "note": "Lifetime"
       }
     ],
-    "crew": [],
+    "crew": [
+      {
+        "id": 1040208,
+        "name": "Stefan Brogren",
+        "job": "Director",
+        "department": "Directing",
+        "profileUrl": "https://image.tmdb.org/t/p/w500/f2fQZarkLMgJ6QLkFu1H0Qv5d1.jpg",
+        "creditId": "6b19e93f5a1be0162fdcff3c"
+      },
+      {
+        "id": 1519236,
+        "name": "Erica Deutschman",
+        "job": "Writer",
+        "department": "Writing",
+        "profileUrl": "https://image.tmdb.org/t/p/w500/dentb8VJpk00AzNqeS51Bs0GMMM.jpg",
+        "creditId": "6b19e946a341ffb9aeb12056"
+      }
+    ],
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-10T03:25:12.971Z",
-    "tmdbFetchedAt": "2026-12-10T03:25:12.971Z",
+    "tmdbUpdatedAt": "2026-12-18T05:56:41.746Z",
+    "tmdbFetchedAt": "2026-12-18T05:56:41.746Z",
     "premiereDate": "2026-12-12",
     "imdbId": "tt50414173",
     "alternativeTitles": [
@@ -199933,7 +200008,8 @@ export const MOVIES: Movie[] = [
         "country": "US"
       }
     ],
-    "backdropUrl": "/images/backdrops/1799525.jpg"
+    "backdropUrl": "/images/backdrops/1799525.jpg",
+    "director": "Stefan Brogren"
   },
   {
     "id": "lifetime-2026-a-second-chance-christmas-letter",
@@ -199964,8 +200040,8 @@ export const MOVIES: Movie[] = [
       }
     ],
     "tmdbId": 1799526,
-    "isComingSoon": true,
-    "status": "coming-soon",
+    "isComingSoon": false,
+    "status": "collection",
     "originalTitle": "A Second Chance Christmas Letter",
     "runtimeMinutes": 88,
     "genres": [
@@ -199995,8 +200071,8 @@ export const MOVIES: Movie[] = [
     "trailers": [],
     "voteAverage": 0,
     "voteCount": 0,
-    "tmdbUpdatedAt": "2026-12-10T03:25:13.221Z",
-    "tmdbFetchedAt": "2026-12-10T03:25:13.221Z",
+    "tmdbUpdatedAt": "2026-12-18T05:56:41.910Z",
+    "tmdbFetchedAt": "2026-12-18T05:56:41.910Z",
     "premiereDate": "2026-12-13",
     "imdbId": "tt50414384"
   },
