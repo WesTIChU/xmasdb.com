@@ -74981,9 +74981,9 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1754947",
       "imdb": "https://www.imdb.com/title/tt43674919/"
     },
-    "tmdbUpdatedAt": "2026-12-18T22:14:34.770Z",
+    "tmdbUpdatedAt": "2026-12-19T05:31:02.592Z",
     "premiereDate": "2026-12-19",
-    "tmdbFetchedAt": "2026-12-18T22:14:34.770Z",
+    "tmdbFetchedAt": "2026-12-19T05:31:02.592Z",
     "keywords": [
       {
         "name": "fake relationship",
@@ -74998,7 +74998,7 @@ export const MOVIES: Movie[] = [
       "value": "G",
       "country": "US",
       "source": "tmdb",
-      "lastConfirmedAt": "2026-12-18T22:14:34.770Z"
+      "lastConfirmedAt": "2026-12-19T05:31:02.592Z"
     },
     "backdropUrl": "/images/backdrops/1754947.jpg"
   },
@@ -149762,14 +149762,14 @@ export const MOVIES: Movie[] = [
     ],
     "voteAverage": 0,
     "voteCount": 0,
-    "status": "coming-soon",
-    "isComingSoon": true,
+    "status": "collection",
+    "isComingSoon": false,
     "links": {
       "tmdb": "https://www.themoviedb.org/movie/1773270",
       "imdb": "https://www.imdb.com/title/tt46076903/"
     },
-    "tmdbUpdatedAt": "2026-12-18T22:14:35.547Z",
-    "tmdbFetchedAt": "2026-12-18T22:14:35.547Z",
+    "tmdbUpdatedAt": "2026-12-19T05:31:03.061Z",
+    "tmdbFetchedAt": "2026-12-19T05:31:03.061Z",
     "keywords": [
       {
         "id": 11836,
@@ -149894,8 +149894,8 @@ export const MOVIES: Movie[] = [
       "tmdb": "https://www.themoviedb.org/movie/1773266",
       "imdb": "https://www.imdb.com/title/tt46076921/"
     },
-    "tmdbUpdatedAt": "2026-12-18T22:14:36.265Z",
-    "tmdbFetchedAt": "2026-12-18T22:14:36.265Z",
+    "tmdbUpdatedAt": "2026-12-19T05:31:03.708Z",
+    "tmdbFetchedAt": "2026-12-19T05:31:03.708Z",
     "keywords": [
       {
         "id": 207317,
@@ -150037,8 +150037,8 @@ export const MOVIES: Movie[] = [
       "imdb": "https://www.imdb.com/title/tt46076940/"
     },
     "premiereDate": "2026-12-20",
-    "tmdbUpdatedAt": "2026-12-18T22:14:36.993Z",
-    "tmdbFetchedAt": "2026-12-18T22:14:36.993Z",
+    "tmdbUpdatedAt": "2026-12-19T05:31:04.181Z",
+    "tmdbFetchedAt": "2026-12-19T05:31:04.181Z",
     "alternativeTitles": [
       {
         "title": "Single at the Wedding",
