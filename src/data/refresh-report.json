@@ -1,5 +1,5 @@
 {
-  "refreshedAt": "2026-12-20T12:42:25.739Z",
+  "refreshedAt": "2026-12-20T21:49:04.488Z",
   "catalogueMovies": 838,
   "moviesWithTmdbIds": 838,
   "moviesSuccessfullyRefreshed": 1,
@@ -19,5 +19,5 @@
   "staleImages": 0,
   "legacyImagesAwaitingFreshnessTimestamp": 0,
   "oldestSuccessfulFetchAt": "2026-09-25T18:44:20.927Z",
-  "oldestSuccessfulFetchAgeDays": 85
+  "oldestSuccessfulFetchAgeDays": 86
 }
