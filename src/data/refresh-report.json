@@ -1,18 +1,12 @@
 {
-  "refreshedAt": "2026-12-20T05:25:28.719Z",
+  "refreshedAt": "2026-12-20T12:42:25.739Z",
   "catalogueMovies": 838,
   "moviesWithTmdbIds": 838,
-  "moviesSuccessfullyRefreshed": 3,
-  "movieFailures": [
-    {
-      "tmdbId": 1799527,
-      "title": "Love on the Christmas List",
-      "message": "TMDB returned no movie data for 1799527"
-    }
-  ],
+  "moviesSuccessfullyRefreshed": 1,
+  "movieFailures": [],
   "moviesWithTmdbRating": 769,
   "moviesWithoutTmdbRating": 69,
-  "uniqueCatalogueActors": 24,
+  "uniqueCatalogueActors": 8,
   "actorsSuccessfullyRefreshed": 0,
   "actorFailures": [],
   "imageWarnings": [],
@@ -21,7 +15,7 @@
   "freshActors": 2810,
   "staleActors": 0,
   "legacyActorsAwaitingFreshnessTimestamp": 5498,
-  "freshImages": 6,
+  "freshImages": 2,
   "staleImages": 0,
   "legacyImagesAwaitingFreshnessTimestamp": 0,
   "oldestSuccessfulFetchAt": "2026-09-25T18:44:20.927Z",

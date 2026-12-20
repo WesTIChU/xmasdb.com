@@ -150037,8 +150037,8 @@ export const MOVIES: Movie[] = [
       "imdb": "https://www.imdb.com/title/tt46076940/"
     },
     "premiereDate": "2026-12-20",
-    "tmdbUpdatedAt": "2026-12-20T05:25:28.204Z",
-    "tmdbFetchedAt": "2026-12-20T05:25:28.204Z",
+    "tmdbUpdatedAt": "2026-12-20T12:42:25.515Z",
+    "tmdbFetchedAt": "2026-12-20T12:42:25.515Z",
     "alternativeTitles": [
       {
         "title": "Single at the Wedding",
